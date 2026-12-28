@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Senior Fund - Transparent Committee Money</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Senior Fund</h1>
+    <p class="tagline">Every contribution and every spending, public and impossible to quietly change.</p>
+    <div class="wallet">
+      <button id="connectBtn">Connect Wallet</button>
+      <span id="account" class="muted">Not connected</span>
+      <span id="roleBadge" class="badge hidden"></span>
+    </div>
+  </header>
+
+  <main>
+    <section class="cards">
+      <div class="card"><h3>Balance</h3><p id="balance" class="big">-</p></div>
+      <div class="card"><h3>Total collected</h3><p id="totalContributed" class="big">-</p></div>
+      <div class="card"><h3>Total spent</h3><p id="totalSpent" class="big">-</p></div>
+      <div class="card"><h3>Approvals needed</h3><p id="required" class="big">-</p></div>
+    </section>
+
+    <p id="status" class="status"></p>
+
+    <section id="committeeForms" class="forms hidden">
+      <div class="panel">
+        <h2>Record a contribution</h2>
+        <input id="cName" placeholder="Contributor name or ID" />
+        <input id="cAmount" type="number" min="1" placeholder="Amount (ETB)" />
+        <input id="cRef" placeholder="Payment reference (cash receipt no. / Telebirr ID)" />
+        <button id="cBtn">Record contribution</button>
+      </div>
+
+      <div class="panel">
+        <h2>Create a spending request</h2>
+        <input id="rPurpose" placeholder="What is it for? (e.g. Senior jerseys)" />
+        <input id="rPayee" placeholder="Paid to (e.g. Printing shop name)" />
+        <input id="rAmount" type="number" min="1" placeholder="Amount (ETB)" />
+        <button id="rBtn">Create request</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Spending requests</h2>
+      <div id="requests" class="list"><p class="muted">Connect your wallet to load data.</p></div>
+    </section>
+
+    <section class="panel">
+      <h2>Contribution history</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>#</th><th>Contributor</th><th>Amount (ETB)</th><th>Reference</th><th>Date</th></tr>
+          </thead>
+          <tbody id="contributions"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Committee members</h2>
+      <ul id="committeeList" class="addr-list"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p class="muted">Prototype: payments are made by cash, Telebirr, or bank and recorded here. The blockchain keeps the record and the approval rules honest.</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/5.7.2/ethers.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
