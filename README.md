@@ -63,11 +63,11 @@ These are test accounts on the Sepolia test network. They hold only free test mo
 
 | Role | Address |
 |---|---|
-| Committee member 1 (Account 1) | `[0x96Bc743497014d2Aa63046544ECB559410519492]` |
-| Committee member 2 (Account 2) | `[0x9d530039f898875434612e0AAF4d2801b1C72B8C]` |
-| Committee member 3 (Account 3) | `[0x97CE792fb710f130bfff425A980616942E5Ad75f]` |
-| Committee member 4 (Account 4) | `[0x40957b27000A9345CeedeE7c73557a3BbFf0ca12]` |
-| Committee member 5 (Account 5) | `[0x97BfB832A51aDc0F5aEBd0ADC884c97aE94dE8b2]` |
+| Committee member 1 (Account 1) | `0x96Bc743497014d2Aa63046544ECB559410519492` |
+| Committee member 2 (Account 2) | `0x9d530039f898875434612e0AAF4d2801b1C72B8C` |
+| Committee member 3 (Account 3) | `0x97CE792fb710f130bfff425A980616942E5Ad75f` |
+| Committee member 4 (Account 4) | `0x40957b27000A9345CeedeE7c73557a3BbFf0ca12` |
+| Committee member 5 (Account 5) | `0x97BfB832A51aDc0F5aEBd0ADC884c97aE94dE8b2` |
 
 Any other wallet can connect as a **Viewer**: it can see all data but cannot record or approve anything.
 
