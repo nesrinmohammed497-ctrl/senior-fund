@@ -16,7 +16,7 @@ const ABI = [
   "function recordContribution(string contributor, uint256 amount, string paymentRef)",
   "function createRequest(string purpose, string payee, uint256 amount)",
   "function approve(uint256 id)"
-];
+]; 
 
 let provider, signer, contract, account, isMember = false;
 
